@@ -1,0 +1,562 @@
+{
+  "Sensei": {
+    "name": "Sensei",
+    "standing_span_px": 579.5898140072823,
+    "standing_span_definition": "Median initial 2-second nose-to-mean-ankle vertical span, in upright/reflected image pixels.",
+    "boundary_method": "Proposal: Gaussian sigma=3-frame wrist-minus-shoulder height; overhead peaks with prominence >=0.15 standing span and separation>=90 frames. Start/end at 10% departure/90% recovery relative to adjacent local rest levels. Visually review before use. No physical contact in these solo drills.",
+    "events": [
+      {
+        "strike": 1,
+        "direction": "forward",
+        "start_frame": 284,
+        "peak_frame": 413,
+        "end_frame": 544,
+        "start_seconds": 11.176933,
+        "end_seconds": 19.854178,
+        "duration_seconds": 8.677245000000001,
+        "hip_displacement_standing_spans": 0.2652974082589055,
+        "proposed_end_frame": 529
+      },
+      {
+        "strike": 2,
+        "direction": "backward",
+        "start_frame": 608,
+        "peak_frame": 703,
+        "end_frame": 826,
+        "start_seconds": 21.990111,
+        "end_seconds": 29.265567,
+        "duration_seconds": 7.275456000000002,
+        "hip_displacement_standing_spans": -0.32121305908977676,
+        "proposed_end_frame": 811
+      },
+      {
+        "strike": 3,
+        "direction": "forward",
+        "start_frame": 896,
+        "peak_frame": 986,
+        "end_frame": 1118,
+        "start_seconds": 31.601822,
+        "end_seconds": 39.010778,
+        "duration_seconds": 7.408956000000003,
+        "hip_displacement_standing_spans": 0.3204085028923408,
+        "proposed_end_frame": 1103
+      },
+      {
+        "strike": 4,
+        "direction": "backward",
+        "start_frame": 1185,
+        "peak_frame": 1272,
+        "end_frame": 1411,
+        "start_seconds": 41.246878,
+        "end_seconds": 48.789311,
+        "duration_seconds": 7.5424329999999955,
+        "hip_displacement_standing_spans": -0.325312098181526,
+        "proposed_end_frame": 1396
+      },
+      {
+        "strike": 5,
+        "direction": "forward",
+        "start_frame": 1485,
+        "peak_frame": 1605,
+        "end_frame": 1704,
+        "start_seconds": 51.259078,
+        "end_seconds": 58.568022,
+        "duration_seconds": 7.308943999999997,
+        "hip_displacement_standing_spans": 0.30850324079126235,
+        "proposed_end_frame": 1689
+      },
+      {
+        "strike": 6,
+        "direction": "backward",
+        "start_frame": 1789,
+        "peak_frame": 1883,
+        "end_frame": 2011,
+        "start_seconds": 61.404767,
+        "end_seconds": 68.813711,
+        "duration_seconds": 7.408943999999998,
+        "hip_displacement_standing_spans": -0.3297626080226155,
+        "proposed_end_frame": 1996
+      },
+      {
+        "strike": 7,
+        "direction": "forward",
+        "start_frame": 2082,
+        "peak_frame": 2175,
+        "end_frame": 2303,
+        "start_seconds": 71.183311,
+        "end_seconds": 78.558922,
+        "duration_seconds": 7.375610999999992,
+        "hip_displacement_standing_spans": 0.31907026858410614,
+        "proposed_end_frame": 2288
+      },
+      {
+        "strike": 8,
+        "direction": "backward",
+        "start_frame": 2375,
+        "peak_frame": 2467,
+        "end_frame": 2594,
+        "start_seconds": 80.961856,
+        "end_seconds": 88.2708,
+        "duration_seconds": 7.308943999999997,
+        "hip_displacement_standing_spans": -0.31098014862179774,
+        "proposed_end_frame": 2579
+      },
+      {
+        "strike": 9,
+        "direction": "forward",
+        "start_frame": 2670,
+        "peak_frame": 2767,
+        "end_frame": 2889,
+        "start_seconds": 90.807222,
+        "end_seconds": 98.116167,
+        "duration_seconds": 7.3089450000000085,
+        "hip_displacement_standing_spans": 0.32141419609713184,
+        "proposed_end_frame": 2874
+      },
+      {
+        "strike": 10,
+        "direction": "backward",
+        "start_frame": 2960,
+        "peak_frame": 3048,
+        "end_frame": 3174,
+        "start_seconds": 100.485767,
+        "end_seconds": 107.627722,
+        "duration_seconds": 7.14195500000001,
+        "hip_displacement_standing_spans": -0.32195383233729596,
+        "proposed_end_frame": 3159
+      }
+    ],
+    "review_status": "reviewed",
+    "slowdown_factor": null,
+    "review_note": "Start/overhead proposed from wrist motion. Cut-finish references adjusted after visual source-frame review. All 16 sampled phases per strike reviewed for obvious shaft/background mismatches; not a ground-truth accuracy assessment. Boundary precision is not calibrated.",
+    "shinai_exclusions": [
+      {
+        "strike": 1,
+        "phase_index": 14,
+        "reason": "Visual review: stationary doorway edge rather than shinai"
+      },
+      {
+        "strike": 3,
+        "phase_index": 14,
+        "reason": "Visual review: stationary doorway edge rather than shinai"
+      },
+      {
+        "strike": 7,
+        "phase_index": 12,
+        "reason": "Visual review: stationary doorway edge rather than shinai"
+      }
+    ],
+    "source_sha256": "8adbff98dbb98ec5813a9a26a006b0906d1f465559f38dbed81261cc9905827c"
+  },
+  "Joe": {
+    "name": "Joe",
+    "standing_span_px": 549.0564028769732,
+    "standing_span_definition": "Median initial 2-second nose-to-mean-ankle vertical span, in upright/reflected image pixels.",
+    "boundary_method": "Proposal: Gaussian sigma=3-frame wrist-minus-shoulder height; overhead peaks with prominence >=0.15 standing span and separation>=90 frames. Start/end at 10% departure/90% recovery relative to adjacent local rest levels. Visually review before use. No physical contact in these solo drills.",
+    "events": [
+      {
+        "strike": 1,
+        "direction": "forward",
+        "start_frame": 343,
+        "peak_frame": 427,
+        "end_frame": 536,
+        "start_seconds": 12.716267,
+        "end_seconds": 19.157578,
+        "duration_seconds": 6.441311000000001,
+        "hip_displacement_standing_spans": 0.3138485860808251,
+        "proposed_end_frame": 506
+      },
+      {
+        "strike": 2,
+        "direction": "backward",
+        "start_frame": 622,
+        "peak_frame": 700,
+        "end_frame": 815,
+        "start_seconds": 22.027667,
+        "end_seconds": 28.4688,
+        "duration_seconds": 6.441133000000001,
+        "hip_displacement_standing_spans": -0.31849312974847294,
+        "proposed_end_frame": 785
+      },
+      {
+        "strike": 3,
+        "direction": "forward",
+        "start_frame": 882,
+        "peak_frame": 969,
+        "end_frame": 1083,
+        "start_seconds": 30.7049,
+        "end_seconds": 37.413033,
+        "duration_seconds": 6.708133,
+        "hip_displacement_standing_spans": 0.30886585961533397,
+        "proposed_end_frame": 1053
+      },
+      {
+        "strike": 4,
+        "direction": "backward",
+        "start_frame": 1164,
+        "peak_frame": 1249,
+        "end_frame": 1365,
+        "start_seconds": 40.116444,
+        "end_seconds": 46.824578,
+        "duration_seconds": 6.708134000000001,
+        "hip_displacement_standing_spans": -0.33814096177446545,
+        "proposed_end_frame": 1335
+      },
+      {
+        "strike": 5,
+        "direction": "forward",
+        "start_frame": 1446,
+        "peak_frame": 1532,
+        "end_frame": 1659,
+        "start_seconds": 49.527844,
+        "end_seconds": 56.636456,
+        "duration_seconds": 7.108612000000001,
+        "hip_displacement_standing_spans": 0.3283174306984426,
+        "proposed_end_frame": 1629
+      },
+      {
+        "strike": 6,
+        "direction": "backward",
+        "start_frame": 1747,
+        "peak_frame": 1825,
+        "end_frame": 1951,
+        "start_seconds": 59.573367,
+        "end_seconds": 66.381667,
+        "duration_seconds": 6.808299999999996,
+        "hip_displacement_standing_spans": -0.354119075810329,
+        "proposed_end_frame": 1921
+      },
+      {
+        "strike": 7,
+        "direction": "forward",
+        "start_frame": 2029,
+        "peak_frame": 2116,
+        "end_frame": 2237,
+        "start_seconds": 68.984922,
+        "end_seconds": 75.926711,
+        "duration_seconds": 6.941789,
+        "hip_displacement_standing_spans": 0.3059834389165424,
+        "proposed_end_frame": 2207
+      },
+      {
+        "strike": 8,
+        "direction": "backward",
+        "start_frame": 2320,
+        "peak_frame": 2398,
+        "end_frame": 2514,
+        "start_seconds": 78.696789,
+        "end_seconds": 85.171267,
+        "duration_seconds": 6.474478000000005,
+        "hip_displacement_standing_spans": -0.29510445040286165,
+        "proposed_end_frame": 2484
+      },
+      {
+        "strike": 9,
+        "direction": "forward",
+        "start_frame": 2593,
+        "peak_frame": 2677,
+        "end_frame": 2796,
+        "start_seconds": 87.807856,
+        "end_seconds": 94.582811,
+        "duration_seconds": 6.774955000000006,
+        "hip_displacement_standing_spans": 0.32313483957154515,
+        "proposed_end_frame": 2766
+      },
+      {
+        "strike": 10,
+        "direction": "backward",
+        "start_frame": 2871,
+        "peak_frame": 2942,
+        "end_frame": 3074,
+        "start_seconds": 97.085744,
+        "end_seconds": 103.860711,
+        "duration_seconds": 6.7749669999999895,
+        "hip_displacement_standing_spans": -0.32223773485259183,
+        "proposed_end_frame": 3044
+      }
+    ],
+    "review_status": "reviewed",
+    "slowdown_factor": null,
+    "review_note": "Start/overhead proposed from wrist motion. Cut-finish references adjusted after visual source-frame review. All 16 sampled phases per strike reviewed for obvious shaft/background mismatches; not a ground-truth accuracy assessment. Boundary precision is not calibrated.",
+    "shinai_exclusions": [],
+    "source_sha256": "9d36b0de2fed0a3bbab1f9bdd2f340f2369d35697869366094dcc500e741215c"
+  },
+  "Martyna": {
+    "name": "Martyna",
+    "standing_span_px": 523.9402177333832,
+    "standing_span_definition": "Median initial 2-second nose-to-mean-ankle vertical span, in upright/reflected image pixels.",
+    "boundary_method": "Proposal: Gaussian sigma=3-frame wrist-minus-shoulder height; overhead peaks with prominence >=0.15 standing span and separation>=90 frames. Start/end at 10% departure/90% recovery relative to adjacent local rest levels. Visually review before use. No physical contact in these solo drills.",
+    "events": [
+      {
+        "strike": 1,
+        "direction": "forward",
+        "start_frame": 271,
+        "peak_frame": 374,
+        "end_frame": 509,
+        "start_seconds": 10.556522,
+        "end_seconds": 18.499622,
+        "duration_seconds": 7.943099999999999,
+        "hip_displacement_standing_spans": 0.3187418731880973,
+        "proposed_end_frame": 464
+      },
+      {
+        "strike": 2,
+        "direction": "backward",
+        "start_frame": 553,
+        "peak_frame": 637,
+        "end_frame": 787,
+        "start_seconds": 19.968078,
+        "end_seconds": 27.7775,
+        "duration_seconds": 7.809422000000001,
+        "hip_displacement_standing_spans": -0.3801671532503255,
+        "proposed_end_frame": 742
+      },
+      {
+        "strike": 3,
+        "direction": "forward",
+        "start_frame": 816,
+        "peak_frame": 923,
+        "end_frame": 1057,
+        "start_seconds": 28.745478,
+        "end_seconds": 36.788567,
+        "duration_seconds": 8.043089000000002,
+        "hip_displacement_standing_spans": 0.29950940275587834,
+        "proposed_end_frame": 1012
+      },
+      {
+        "strike": 4,
+        "direction": "backward",
+        "start_frame": 1088,
+        "peak_frame": 1186,
+        "end_frame": 1334,
+        "start_seconds": 37.8232,
+        "end_seconds": 46.033133,
+        "duration_seconds": 8.209933,
+        "hip_displacement_standing_spans": -0.37358380054532014,
+        "proposed_end_frame": 1289
+      },
+      {
+        "strike": 5,
+        "direction": "forward",
+        "start_frame": 1389,
+        "peak_frame": 1494,
+        "end_frame": 1632,
+        "start_seconds": 47.868733,
+        "end_seconds": 55.978656,
+        "duration_seconds": 8.109923000000002,
+        "hip_displacement_standing_spans": 0.40748351670944843,
+        "proposed_end_frame": 1587
+      },
+      {
+        "strike": 6,
+        "direction": "backward",
+        "start_frame": 1670,
+        "peak_frame": 1765,
+        "end_frame": 1922,
+        "start_seconds": 57.246789,
+        "end_seconds": 65.657044,
+        "duration_seconds": 8.410255,
+        "hip_displacement_standing_spans": -0.38345761145269913,
+        "proposed_end_frame": 1877
+      },
+      {
+        "strike": 7,
+        "direction": "forward",
+        "start_frame": 1975,
+        "peak_frame": 2084,
+        "end_frame": 2219,
+        "start_seconds": 67.425822,
+        "end_seconds": 75.569078,
+        "duration_seconds": 8.143256000000008,
+        "hip_displacement_standing_spans": 0.32579174460296284,
+        "proposed_end_frame": 2174
+      },
+      {
+        "strike": 8,
+        "direction": "backward",
+        "start_frame": 2265,
+        "peak_frame": 2366,
+        "end_frame": 2520,
+        "start_seconds": 77.104356,
+        "end_seconds": 85.614767,
+        "duration_seconds": 8.510411000000005,
+        "hip_displacement_standing_spans": -0.3337106495535203,
+        "proposed_end_frame": 2475
+      },
+      {
+        "strike": 9,
+        "direction": "forward",
+        "start_frame": 2560,
+        "peak_frame": 2669,
+        "end_frame": 2799,
+        "start_seconds": 86.949733,
+        "end_seconds": 94.925989,
+        "duration_seconds": 7.9762560000000065,
+        "hip_displacement_standing_spans": 0.3396403628080881,
+        "proposed_end_frame": 2754
+      },
+      {
+        "strike": 10,
+        "direction": "backward",
+        "start_frame": 2833,
+        "peak_frame": 2949,
+        "end_frame": 3073,
+        "start_seconds": 96.060789,
+        "end_seconds": 104.070556,
+        "duration_seconds": 8.009766999999997,
+        "hip_displacement_standing_spans": -0.387804089597025,
+        "proposed_end_frame": 3028
+      }
+    ],
+    "review_status": "reviewed",
+    "slowdown_factor": null,
+    "review_note": "Start/overhead proposed from wrist motion. Cut-finish references adjusted after visual source-frame review. All 16 sampled phases per strike reviewed for obvious shaft/background mismatches; not a ground-truth accuracy assessment. Boundary precision is not calibrated.",
+    "shinai_exclusions": [
+      {
+        "strike": 6,
+        "phase_index": 1,
+        "reason": "Visual review: stationary doorway edge rather than shinai"
+      }
+    ],
+    "source_sha256": "922f297c9dea7c88634ced2f5f800459da1d8e842650c6b907dee8b46e6e4c18"
+  },
+  "Jin": {
+    "name": "Jin",
+    "standing_span_px": 557.936028458178,
+    "standing_span_definition": "Median initial 2-second nose-to-mean-ankle vertical span, in upright/reflected image pixels.",
+    "boundary_method": "Proposal: Gaussian sigma=3-frame wrist-minus-shoulder height; overhead peaks with prominence >=0.15 standing span and separation>=90 frames. Start/end at 10% departure/90% recovery relative to adjacent local rest levels. Visually review before use. No physical contact in these solo drills.",
+    "events": [
+      {
+        "strike": 1,
+        "direction": "forward",
+        "start_frame": 53,
+        "peak_frame": 139,
+        "end_frame": 246,
+        "start_seconds": 3.328922,
+        "end_seconds": 9.770067,
+        "duration_seconds": 6.441144999999999,
+        "hip_displacement_standing_spans": 0.2980359984682904,
+        "proposed_end_frame": 221
+      },
+      {
+        "strike": 2,
+        "direction": "backward",
+        "start_frame": 311,
+        "peak_frame": 395,
+        "end_frame": 503,
+        "start_seconds": 11.939322,
+        "end_seconds": 18.347133,
+        "duration_seconds": 6.407810999999999,
+        "hip_displacement_standing_spans": -0.3436400159618715,
+        "proposed_end_frame": 478
+      },
+      {
+        "strike": 3,
+        "direction": "forward",
+        "start_frame": 570,
+        "peak_frame": 659,
+        "end_frame": 765,
+        "start_seconds": 20.583233,
+        "end_seconds": 27.0912,
+        "duration_seconds": 6.507967000000001,
+        "hip_displacement_standing_spans": 0.2857361469193103,
+        "proposed_end_frame": 740
+      },
+      {
+        "strike": 4,
+        "direction": "backward",
+        "start_frame": 827,
+        "peak_frame": 906,
+        "end_frame": 1021,
+        "start_seconds": 29.160311,
+        "end_seconds": 35.634944,
+        "duration_seconds": 6.474632999999997,
+        "hip_displacement_standing_spans": -0.3076987027193548,
+        "proposed_end_frame": 996
+      },
+      {
+        "strike": 5,
+        "direction": "forward",
+        "start_frame": 1082,
+        "peak_frame": 1169,
+        "end_frame": 1285,
+        "start_seconds": 37.670722,
+        "end_seconds": 44.579178,
+        "duration_seconds": 6.908456000000001,
+        "hip_displacement_standing_spans": 0.3024025017276261,
+        "proposed_end_frame": 1260
+      },
+      {
+        "strike": 6,
+        "direction": "backward",
+        "start_frame": 1345,
+        "peak_frame": 1442,
+        "end_frame": 1544,
+        "start_seconds": 46.581622,
+        "end_seconds": 53.223089,
+        "duration_seconds": 6.641466999999999,
+        "hip_displacement_standing_spans": -0.3111332932979374,
+        "proposed_end_frame": 1519
+      },
+      {
+        "strike": 7,
+        "direction": "forward",
+        "start_frame": 1608,
+        "peak_frame": 1700,
+        "end_frame": 1803,
+        "start_seconds": 55.359022,
+        "end_seconds": 61.866833,
+        "duration_seconds": 6.507810999999997,
+        "hip_displacement_standing_spans": 0.29961011447810987,
+        "proposed_end_frame": 1778
+      },
+      {
+        "strike": 8,
+        "direction": "backward",
+        "start_frame": 1862,
+        "peak_frame": 1953,
+        "end_frame": 2057,
+        "start_seconds": 63.835944,
+        "end_seconds": 70.343911,
+        "duration_seconds": 6.507967000000008,
+        "hip_displacement_standing_spans": -0.33107809633776547,
+        "proposed_end_frame": 2032
+      },
+      {
+        "strike": 9,
+        "direction": "forward",
+        "start_frame": 2113,
+        "peak_frame": 2205,
+        "end_frame": 2300,
+        "start_seconds": 72.212856,
+        "end_seconds": 78.453833,
+        "duration_seconds": 6.240977000000001,
+        "hip_displacement_standing_spans": 0.29028520151122184,
+        "proposed_end_frame": 2275
+      },
+      {
+        "strike": 10,
+        "direction": "backward",
+        "start_frame": 2383,
+        "peak_frame": 2473,
+        "end_frame": 2570,
+        "start_seconds": 81.223744,
+        "end_seconds": 87.464733,
+        "duration_seconds": 6.240988999999999,
+        "hip_displacement_standing_spans": -0.31882425732427516,
+        "proposed_end_frame": 2545
+      }
+    ],
+    "review_status": "reviewed",
+    "slowdown_factor": null,
+    "review_note": "Start/overhead proposed from wrist motion. Cut-finish references adjusted after visual source-frame review. All 16 sampled phases per strike reviewed for obvious shaft/background mismatches; not a ground-truth accuracy assessment. Boundary precision is not calibrated.",
+    "shinai_exclusions": [
+      {
+        "strike": 2,
+        "phase_index": 4,
+        "reason": "Visual review: stationary doorway edge rather than shinai"
+      }
+    ],
+    "source_sha256": "042b597369915ff2a9af7e0537ef2b121be83e9ebb754b26cc044eb7bf6b091d"
+  }
+}

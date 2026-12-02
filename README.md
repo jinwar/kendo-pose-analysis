@@ -312,3 +312,56 @@ are directed to `.cache` inside the project.
 
 Videos, model weights, environments, caches, and generated outputs are excluded
 by `.gitignore`. Repository: https://github.com/jinwar/kendo-pose-analysis.
+
+## Slow-motion solo drills: Sensei, Joe, Martyna and Jin
+
+`outputs/sensei_templates/index.html` contains six 4×4 comparisons (each student
+against Sensei, forward and backward separately), eight individual average
+figures, JSON templates, and two download ZIPs. Each average includes five cuts.
+All shinai guides are solid. The original contact-aligned analysis is preserved.
+
+These four recordings have an **unknown slow-motion factor**. The new figures
+use **movement phase**, never real execution milliseconds or speed. Each full
+movement is mapped piecewise: selected start = 0%, overhead wrist transition =
+50%, cut-finish reference = 100%. Sixteen evenly spaced phases are displayed.
+This intentionally changes the time-alignment method used for the earlier
+contact comparisons. There is no physical contact in these solo drills.
+
+YOLOX-m updates an expanded person crop every ten frames; RTMPose-m estimates
+17 joints independently on every decoded frame. FFmpeg presentation timestamps
+are used for pose interpolation. The supplied sideways recordings are rotated
+clockwise and reflected to face right. Initial nose-to-ankle image span supplies
+one scale per person; every strike is translated once to its finish-frame hip.
+Forward/backward displacement remains visible. This is 2D image normalization,
+not a camera calibration or a true body-height measurement.
+
+Boundary proposals come from wrist height. `drill_annotations.json` records the
+visually reviewed cut-finish adjustments, original proposals, source hashes,
+and five rejected background-edge shinai detections. Boundaries are approximate;
+no frame-level accuracy has been established. Weapon estimates use visible line
+segments near the wrists, tan color support, and a temporal-median background
+filter. They are evaluated at the 16 sampled source frames per strike. Joint
+means require at least three confident observations, with outliers downweighted;
+shinai means require at least three supported, directionally consistent estimates.
+Their lengths are schematic (0.65 standing spans), not measured endpoints.
+Unresolved phases are omitted. Hakama-hidden legs and camera perspective remain
+limitations. Source-frame review sheets are saved alongside the phase samples.
+
+Run from the repository with the existing environment:
+
+```bash
+# Defaults to ~/Downloads/{Sensei,Joe,Martyna,Jin}.mp4.
+# Set KENDO_DRILL_INPUT_DIR to use a different source directory.
+.venv/bin/python drill_inference.py
+# Optional proposals/review sheets; does not overwrite reviewed annotations:
+.venv/bin/python drill_events.py
+.venv/bin/python drill_templates.py --extract Sensei Joe Martyna Jin --build
+.venv/bin/python results_index.py
+```
+
+Inference caches and source hashes are in each person's `complete.json`.
+Annotations apply only to these exact source videos. For different footage,
+remove the affected inference cache, create and visually review new boundary
+annotations, and regenerate phase samples before building. `--build` alone
+rebuilds plots from cached phase samples and applies recorded shaft exclusions.
+Videos, pose caches, source review images and generated figures remain local.
