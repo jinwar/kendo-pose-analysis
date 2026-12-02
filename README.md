@@ -365,3 +365,27 @@ remove the affected inference cache, create and visually review new boundary
 annotations, and regenerate phase samples before building. `--build` alone
 rebuilds plots from cached phase samples and applies recorded shaft exclusions.
 Videos, pose caches, source review images and generated figures remain local.
+
+### Manually supplemented shinai directions
+
+`drill_manual_shinai.json` contains 78 visual source-frame annotations: three
+repetitions for each of the 26 previously missing template phases. Each mark
+records the person, strike, phase, exact decoded frame, and an ordered visible
+shaft segment in upright/reflected image coordinates. Source hashes and frame
+checks prevent applying marks to a different video or changed phase alignment.
+These are assistant visual judgments, not automatic detections or verified tips.
+
+The template builder applies these overrides without modifying the raw automatic
+phase cache. Its JSON records `n_manual` alongside total shaft support. All eight
+templates now have a shinai at all 16 phases; support and consistency thresholds
+are unchanged. Generate red-line source overlays with:
+
+```bash
+.venv/bin/python drill_manual_shinai.py
+.venv/bin/python drill_templates.py --build
+```
+
+Review them at `outputs/sensei_templates/manual_review/index.html`. Source review
+and background extraction decode sequentially because random OpenCV frame seeks
+can return mismatched images in these recordings. Plot shafts remain solid and
+schematic in length; movement phases still do not imply real-time speed.

@@ -2,6 +2,7 @@
 import unittest
 import numpy as np
 from drill_templates import phase_times,average
+from drill_manual_shinai import apply_manual
 
 class DrillTests(unittest.TestCase):
     def test_piecewise_phase_uses_pts(self):
@@ -28,5 +29,26 @@ class DrillTests(unittest.TestCase):
         for angles in [[0,0],[0,0,np.pi,np.pi]]:
             q=average(self.samples(angles),'test','forward')
             self.assertTrue(all(f['shinai'] is None for f in q['frames']))
+
+class ManualTests(unittest.TestCase):
+    def setup_case(self):
+        row=dict(strike=1,phase_index=2,source_frame=10,source_pose_xy=[[0.,2.]]*17,
+                 anchor_xy=[0.,0.],standing_span_px=1000.,shinai={'excluded':True})
+        data=dict(source_sha256={'A':'abc'},marks=[dict(name='A',strike=1,phase_index=2,
+                  source_frame=10,segment_xy=[[1.,0.],[11.,0.]],method='manual_visual_direction')])
+        return row,data
+
+    def test_manual_direction_and_anchor_replace_rejected_detection(self):
+        row,data=self.setup_case();apply_manual([row],'A','abc',data)
+        self.assertEqual(row['shinai']['angle_radians'],0)
+        self.assertEqual(row['shinai']['anchor_normalized'],[0.,0.])
+        self.assertNotIn('excluded',row['shinai'])
+        self.assertTrue(row['automatic_shinai']['excluded'])
+
+    def test_wrong_source_or_frame_rejected(self):
+        row,data=self.setup_case()
+        with self.assertRaises(ValueError):apply_manual([row],'A','wrong',data)
+        row['source_frame']=11
+        with self.assertRaises(ValueError):apply_manual([row],'A','abc',data)
 
 if __name__=='__main__':unittest.main()

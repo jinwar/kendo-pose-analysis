@@ -4,6 +4,7 @@ from pathlib import Path
 import cv2,numpy as np
 from drill_inference import ROOT,OUT,NAMES,INPUT,upright
 from drill_shinai import estimate
+from drill_manual_shinai import apply_manual
 from average_strikes import weighted_position,draw_body
 from plot_strikes import plt,save
 PHASES=np.linspace(0,1,16)
@@ -34,10 +35,11 @@ def extract(name,annotation):
     # Temporal median of one full movement rejects stationary door/wall edges.
     background_frames=[]
     background_cap=cv2.VideoCapture(str(INPUT/(name+'.mp4')))
-    for frame_id in sorted({r['source_frame'] for r in samples if r['strike']==1}):
-        background_cap.set(cv2.CAP_PROP_POS_FRAMES,frame_id)
+    background_wanted={r['source_frame'] for r in samples if r['strike']==1}
+    for frame_id in range(max(background_wanted)+1):
         ok,im=background_cap.read()
-        if ok:background_frames.append(cv2.resize(upright(im),None,fx=.5,fy=.5))
+        if not ok:raise ValueError('Background frame decode failed')
+        if frame_id in background_wanted:background_frames.append(cv2.resize(upright(im),None,fx=.5,fy=.5))
     background_cap.release()
     background=np.median(background_frames,axis=0).astype(np.uint8)
     # Regenerate only a small set of phase images, preserving full framewise pose inference.
@@ -83,7 +85,7 @@ def average(samples,name,direction):
             w=np.array([np.mean(r['keypoint_scores'][9:11]) for r in shafts]);theta=np.array([r['shinai']['angle_radians'] for r in shafts]);z=np.average(np.exp(1j*theta),weights=w)
             if abs(z)>=.6:
                 shinai={'anchor_xy':np.average([r['shinai']['anchor_normalized'] for r in shafts],axis=0,weights=w).tolist(),
-                        'angle_radians':float(np.angle(z)),'concentration':float(abs(z)),'n':len(shafts),'schematic_length_standing_spans':.65}
+                        'angle_radians':float(np.angle(z)),'concentration':float(abs(z)),'n':len(shafts),'n_manual':sum(r['shinai'].get('method')=='manual_visual_direction' for r in shafts),'schematic_length_standing_spans':.65}
         frames.append({'phase':float(PHASES[i]),'joints':joints,'shinai':shinai,'n_strikes':len(rows)})
     return {'name':name,'direction':direction,'frames':frames}
 
@@ -104,12 +106,14 @@ def figure(templates,title,path):
     fig.suptitle(title,fontsize=22,fontweight='bold',x=.025,ha='left')
     legend='    '.join(f"{'Blue' if c==BLUE else 'Orange'}: {t['name']} (n={t['frames'][0]['n_strikes']})" for t,c in templates)
     fig.text(.025,.94,legend+'    ·    Read left to right, then down',fontsize=13)
-    fig.text(.025,.025,'Phase alignment: start → overhead transition (50%) → cut finish. Standing-span scaling; finish-frame hip at origin.\nSolid shinai: mean orientation, schematic length; missing estimates omitted. Slow-motion footage: no real-time speed inferred.',fontsize=11,color='#52606d')
+    fig.text(.025,.025,'Phase alignment: start → overhead transition (50%) → cut finish. Standing-span scaling; finish-frame hip at origin.\nSolid shinai: automatic + visually marked directions; schematic length. Slow-motion footage: no real-time speed inferred.',fontsize=11,color='#52606d')
     save(fig,path)
 
 
 def build(annotations):
     (OUT/'reviewed_annotations.json').write_text(json.dumps(annotations,indent=2))
+    manual=json.loads((ROOT/'drill_manual_shinai.json').read_text())
+    (OUT/'manual_shinai_annotations.json').write_text(json.dumps(manual,indent=2))
     templates={};audit=[]
     for name in NAMES:
         if annotations[name]['review_status']!='reviewed':raise ValueError(name+' annotations need review')
@@ -123,6 +127,7 @@ def build(annotations):
         for row in samples:
             reason=exclusions.get((row['strike'],row['phase_index']))
             if reason:row['shinai'].update(excluded=True,exclusion_reason=reason)
+        samples=apply_manual(samples,name,annotations[name]['source_sha256'],manual)
         for direction in ['forward','backward']:
             template=average(samples,name,direction);templates[(name,direction)]=template
             ev=[e for e in annotations[name]['events'] if e['direction']==direction]
@@ -139,7 +144,7 @@ def build(annotations):
             filename=f'{name.lower()}_vs_sensei_{direction}';files.append(filename)
             figure([(templates[('Sensei',direction)],BLUE),(templates[(name,direction)],ORANGE)],f'{name} vs Sensei · {direction} strikes',comparisons/filename)
             cards.append(f'<h2>{name} vs Sensei — {direction}</h2><p><a href="comparisons/{filename}.png">PNG</a> · <a href="comparisons/{filename}.svg">SVG</a></p><img loading="lazy" src="comparisons/{filename}.png" alt="{name} {direction} comparison">')
-    (OUT/'analysis_summary.json').write_text(json.dumps({'analysis':'Solo drill phase templates','timing':'Slow-motion playback time only; slowdown factor not established. No physical contact.','alignment':'Piecewise linear phase mapping: start 0%, overhead hand transition 50%, cut finish 100%. Pose coordinates linearly interpolated in playback time; shafts estimated on nearest sampled source frame.','space':'Upright/reflected coordinates; constant initial nose-to-ankle standing-span normalization per person; each strike translated once by finish hip midpoint; no per-frame recentering.','templates':audit},indent=2))
+    (OUT/'analysis_summary.json').write_text(json.dumps({'analysis':'Solo drill phase templates','manual_shinai':{'marks':len(manual['marks']),'method':'Assistant visual source-frame shaft directions; three repetitions for each previously missing phase; schematic length.'},'timing':'Slow-motion playback time only; slowdown factor not established. No physical contact.','alignment':'Piecewise linear phase mapping: start 0%, overhead hand transition 50%, cut finish 100%. Pose coordinates linearly interpolated in playback time; shafts estimated on nearest sampled source frame.','space':'Upright/reflected coordinates; constant initial nose-to-ankle standing-span normalization per person; each strike translated once by finish hip midpoint; no per-frame recentering.','templates':audit},indent=2))
     with zipfile.ZipFile(OUT/'six_comparisons.zip','w',zipfile.ZIP_DEFLATED) as z:
         for name in files:
             for ext in ['png','svg']:z.write(comparisons/(name+'.'+ext),name+'.'+ext)
@@ -151,7 +156,7 @@ def build(annotations):
 <h1>Forward and backward strikes — compared with Sensei</h1>
 <p>Blue: Sensei. Orange: the named practitioner. Six comparisons, plus eight standalone average templates. Each 4×4 grid shows the full raising and cutting movement at 16 matched phases. Phase 50% aligns the overhead hand transition; 100% is the visually reviewed cut-finish reference, not a physical contact.</p>
 <p>These are slow-motion recordings. Phase labels are used instead of milliseconds; stored durations describe playback, not real execution time. Each person is scaled by their initial standing nose-to-ankle span and each strike is translated once to its finish-frame hip midpoint. This removes global size and position differences while retaining approach/retreat. It does not correct camera perspective or enforce anatomical bone lengths.</p>
-<p>Joint means use confidence weights with low-confidence observations excluded and distant estimates downweighted. Shinai means require at least three visible shaft estimates and consistent directions. Solid shafts have schematic length; no physical tip or speed is inferred. Missing estimates are omitted. Hidden knees under hakama and out-of-frame weapons remain limitations.</p>
+<p>Joint means use confidence weights with low-confidence observations excluded and distant estimates downweighted. Shinai means require at least three visible shaft estimates and consistent directions. Missing template phases were supplemented by 78 visually marked source-frame shaft directions (three repetitions per missing phase). <a href="manual_shinai_annotations.json">Manual annotations</a> and <a href="manual_review/index.html">source overlays</a> are available. Solid shafts have schematic length; no physical tip or speed is inferred. Missing estimates are omitted. Hidden knees under hakama and out-of-frame weapons remain limitations.</p>
 <p><a href="six_comparisons.zip">Six comparison figures (PNG + SVG)</a> · <a href="eight_templates.zip">Eight templates (PNG + SVG + JSON)</a> · <a href="analysis_summary.json">Method and counts</a></p><table><tr><th>Person</th><th>Direction</th><th>Strikes</th><th>Shinai phases</th></tr>'''+table+'</table><h2>Individual templates</h2><ul>'+links+'</ul>'+''.join(cards)+'</html>')
     print(json.dumps(audit,indent=2),flush=True)
 

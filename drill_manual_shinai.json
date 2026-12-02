@@ -1,0 +1,1416 @@
+{
+  "version": 1,
+  "coordinate_system": "Upright/reflected source image pixels, x right, y down; endpoints ordered away from hands.",
+  "source_sha256": {
+    "Sensei": "8adbff98dbb98ec5813a9a26a006b0906d1f465559f38dbed81261cc9905827c",
+    "Joe": "9d36b0de2fed0a3bbab1f9bdd2f340f2369d35697869366094dcc500e741215c",
+    "Martyna": "922f297c9dea7c88634ced2f5f800459da1d8e842650c6b907dee8b46e6e4c18",
+    "Jin": "042b597369915ff2a9af7e0537ef2b121be83e9ebb754b26cc044eb7bf6b091d"
+  },
+  "marks": [
+    {
+      "name": "Sensei",
+      "strike": 1,
+      "phase_index": 2,
+      "source_frame": 318,
+      "segment_xy": [
+        [
+          632,
+          872
+        ],
+        [
+          808,
+          572
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 3,
+      "phase_index": 2,
+      "source_frame": 920,
+      "segment_xy": [
+        [
+          640,
+          840
+        ],
+        [
+          752,
+          500
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 5,
+      "phase_index": 2,
+      "source_frame": 1517,
+      "segment_xy": [
+        [
+          612,
+          816
+        ],
+        [
+          612,
+          476
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 1,
+      "phase_index": 3,
+      "source_frame": 336,
+      "segment_xy": [
+        [
+          588,
+          816
+        ],
+        [
+          572,
+          500
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 3,
+      "phase_index": 3,
+      "source_frame": 932,
+      "segment_xy": [
+        [
+          596,
+          816
+        ],
+        [
+          560,
+          500
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 5,
+      "phase_index": 3,
+      "source_frame": 1533,
+      "segment_xy": [
+        [
+          564,
+          784
+        ],
+        [
+          400,
+          500
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 1,
+      "phase_index": 11,
+      "source_frame": 474,
+      "segment_xy": [
+        [
+          684,
+          792
+        ],
+        [
+          480,
+          556
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 3,
+      "phase_index": 11,
+      "source_frame": 1048,
+      "segment_xy": [
+        [
+          708,
+          792
+        ],
+        [
+          536,
+          528
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 5,
+      "phase_index": 11,
+      "source_frame": 1651,
+      "segment_xy": [
+        [
+          828,
+          804
+        ],
+        [
+          908,
+          488
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 1,
+      "phase_index": 12,
+      "source_frame": 492,
+      "segment_xy": [
+        [
+          792,
+          804
+        ],
+        [
+          820,
+          492
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 3,
+      "phase_index": 12,
+      "source_frame": 1065,
+      "segment_xy": [
+        [
+          828,
+          804
+        ],
+        [
+          900,
+          496
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 5,
+      "phase_index": 12,
+      "source_frame": 1664,
+      "segment_xy": [
+        [
+          896,
+          872
+        ],
+        [
+          1076,
+          708
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 2,
+      "phase_index": 1,
+      "source_frame": 621,
+      "segment_xy": [
+        [
+          836,
+          828
+        ],
+        [
+          988,
+          496
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 4,
+      "phase_index": 1,
+      "source_frame": 1197,
+      "segment_xy": [
+        [
+          868,
+          848
+        ],
+        [
+          1040,
+          532
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 6,
+      "phase_index": 1,
+      "source_frame": 1802,
+      "segment_xy": [
+        [
+          868,
+          856
+        ],
+        [
+          1076,
+          544
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 2,
+      "phase_index": 2,
+      "source_frame": 633,
+      "segment_xy": [
+        [
+          776,
+          780
+        ],
+        [
+          764,
+          472
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 4,
+      "phase_index": 2,
+      "source_frame": 1208,
+      "segment_xy": [
+        [
+          828,
+          796
+        ],
+        [
+          840,
+          484
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Sensei",
+      "strike": 6,
+      "phase_index": 2,
+      "source_frame": 1814,
+      "segment_xy": [
+        [
+          820,
+          792
+        ],
+        [
+          872,
+          456
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 1,
+      "phase_index": 13,
+      "source_frame": 507,
+      "segment_xy": [
+        [
+          632,
+          872
+        ],
+        [
+          788,
+          604
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 3,
+      "phase_index": 13,
+      "source_frame": 1053,
+      "segment_xy": [
+        [
+          624,
+          880
+        ],
+        [
+          752,
+          600
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 5,
+      "phase_index": 13,
+      "source_frame": 1625,
+      "segment_xy": [
+        [
+          612,
+          860
+        ],
+        [
+          688,
+          568
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 2,
+      "phase_index": 2,
+      "source_frame": 643,
+      "segment_xy": [
+        [
+          628,
+          816
+        ],
+        [
+          664,
+          508
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 4,
+      "phase_index": 2,
+      "source_frame": 1187,
+      "segment_xy": [
+        [
+          644,
+          804
+        ],
+        [
+          696,
+          500
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 6,
+      "phase_index": 2,
+      "source_frame": 1768,
+      "segment_xy": [
+        [
+          648,
+          808
+        ],
+        [
+          720,
+          508
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 2,
+      "phase_index": 3,
+      "source_frame": 653,
+      "segment_xy": [
+        [
+          584,
+          780
+        ],
+        [
+          488,
+          504
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 4,
+      "phase_index": 3,
+      "source_frame": 1198,
+      "segment_xy": [
+        [
+          600,
+          772
+        ],
+        [
+          540,
+          488
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 6,
+      "phase_index": 3,
+      "source_frame": 1778,
+      "segment_xy": [
+        [
+          604,
+          776
+        ],
+        [
+          552,
+          480
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 2,
+      "phase_index": 4,
+      "source_frame": 664,
+      "segment_xy": [
+        [
+          524,
+          764
+        ],
+        [
+          296,
+          572
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 4,
+      "phase_index": 4,
+      "source_frame": 1209,
+      "segment_xy": [
+        [
+          540,
+          744
+        ],
+        [
+          352,
+          524
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Joe",
+      "strike": 6,
+      "phase_index": 4,
+      "source_frame": 1789,
+      "segment_xy": [
+        [
+          556,
+          756
+        ],
+        [
+          352,
+          524
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 1,
+      "phase_index": 3,
+      "source_frame": 312,
+      "segment_xy": [
+        [
+          492,
+          792
+        ],
+        [
+          424,
+          476
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 3,
+      "phase_index": 3,
+      "source_frame": 859,
+      "segment_xy": [
+        [
+          516,
+          764
+        ],
+        [
+          480,
+          448
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 5,
+      "phase_index": 3,
+      "source_frame": 1431,
+      "segment_xy": [
+        [
+          480,
+          760
+        ],
+        [
+          432,
+          444
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 1,
+      "phase_index": 4,
+      "source_frame": 326,
+      "segment_xy": [
+        [
+          444,
+          760
+        ],
+        [
+          260,
+          504
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 3,
+      "phase_index": 4,
+      "source_frame": 873,
+      "segment_xy": [
+        [
+          460,
+          740
+        ],
+        [
+          272,
+          496
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 5,
+      "phase_index": 4,
+      "source_frame": 1445,
+      "segment_xy": [
+        [
+          436,
+          740
+        ],
+        [
+          232,
+          512
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 1,
+      "phase_index": 11,
+      "source_frame": 437,
+      "segment_xy": [
+        [
+          576,
+          792
+        ],
+        [
+          368,
+          548
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 3,
+      "phase_index": 11,
+      "source_frame": 986,
+      "segment_xy": [
+        [
+          644,
+          812
+        ],
+        [
+          628,
+          500
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 5,
+      "phase_index": 11,
+      "source_frame": 1558,
+      "segment_xy": [
+        [
+          664,
+          792
+        ],
+        [
+          644,
+          484
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 2,
+      "phase_index": 1,
+      "source_frame": 564,
+      "segment_xy": [
+        [
+          772,
+          840
+        ],
+        [
+          1008,
+          580
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 4,
+      "phase_index": 1,
+      "source_frame": 1101,
+      "segment_xy": [
+        [
+          748,
+          824
+        ],
+        [
+          936,
+          532
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 6,
+      "phase_index": 1,
+      "source_frame": 1683,
+      "segment_xy": [
+        [
+          776,
+          832
+        ],
+        [
+          992,
+          556
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 2,
+      "phase_index": 4,
+      "source_frame": 598,
+      "segment_xy": [
+        [
+          636,
+          740
+        ],
+        [
+          484,
+          452
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 4,
+      "phase_index": 4,
+      "source_frame": 1140,
+      "segment_xy": [
+        [
+          580,
+          720
+        ],
+        [
+          360,
+          504
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 6,
+      "phase_index": 4,
+      "source_frame": 1721,
+      "segment_xy": [
+        [
+          632,
+          728
+        ],
+        [
+          440,
+          472
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 2,
+      "phase_index": 5,
+      "source_frame": 609,
+      "segment_xy": [
+        [
+          564,
+          728
+        ],
+        [
+          332,
+          552
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 4,
+      "phase_index": 5,
+      "source_frame": 1153,
+      "segment_xy": [
+        [
+          508,
+          728
+        ],
+        [
+          236,
+          620
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 6,
+      "phase_index": 5,
+      "source_frame": 1733,
+      "segment_xy": [
+        [
+          560,
+          728
+        ],
+        [
+          328,
+          580
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 2,
+      "phase_index": 12,
+      "source_frame": 727,
+      "segment_xy": [
+        [
+          564,
+          828
+        ],
+        [
+          612,
+          528
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 4,
+      "phase_index": 12,
+      "source_frame": 1275,
+      "segment_xy": [
+        [
+          548,
+          844
+        ],
+        [
+          692,
+          544
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Martyna",
+      "strike": 6,
+      "phase_index": 12,
+      "source_frame": 1859,
+      "segment_xy": [
+        [
+          556,
+          816
+        ],
+        [
+          584,
+          504
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 1,
+      "phase_index": 2,
+      "source_frame": 76,
+      "segment_xy": [
+        [
+          584,
+          844
+        ],
+        [
+          684,
+          532
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 3,
+      "phase_index": 2,
+      "source_frame": 594,
+      "segment_xy": [
+        [
+          576,
+          812
+        ],
+        [
+          584,
+          504
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 5,
+      "phase_index": 2,
+      "source_frame": 1106,
+      "segment_xy": [
+        [
+          580,
+          808
+        ],
+        [
+          648,
+          504
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 1,
+      "phase_index": 3,
+      "source_frame": 87,
+      "segment_xy": [
+        [
+          552,
+          788
+        ],
+        [
+          480,
+          476
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 3,
+      "phase_index": 3,
+      "source_frame": 606,
+      "segment_xy": [
+        [
+          532,
+          764
+        ],
+        [
+          384,
+          488
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 5,
+      "phase_index": 3,
+      "source_frame": 1114,
+      "segment_xy": [
+        [
+          544,
+          776
+        ],
+        [
+          464,
+          480
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 1,
+      "phase_index": 4,
+      "source_frame": 99,
+      "segment_xy": [
+        [
+          492,
+          752
+        ],
+        [
+          296,
+          508
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 3,
+      "phase_index": 4,
+      "source_frame": 617,
+      "segment_xy": [
+        [
+          488,
+          748
+        ],
+        [
+          252,
+          528
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 5,
+      "phase_index": 4,
+      "source_frame": 1127,
+      "segment_xy": [
+        [
+          496,
+          756
+        ],
+        [
+          304,
+          524
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 1,
+      "phase_index": 11,
+      "source_frame": 189,
+      "segment_xy": [
+        [
+          660,
+          784
+        ],
+        [
+          448,
+          540
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 3,
+      "phase_index": 11,
+      "source_frame": 708,
+      "segment_xy": [
+        [
+          660,
+          780
+        ],
+        [
+          496,
+          528
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 5,
+      "phase_index": 11,
+      "source_frame": 1223,
+      "segment_xy": [
+        [
+          664,
+          776
+        ],
+        [
+          548,
+          492
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 1,
+      "phase_index": 12,
+      "source_frame": 203,
+      "segment_xy": [
+        [
+          764,
+          828
+        ],
+        [
+          816,
+          504
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 3,
+      "phase_index": 12,
+      "source_frame": 723,
+      "segment_xy": [
+        [
+          768,
+          824
+        ],
+        [
+          856,
+          492
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 5,
+      "phase_index": 12,
+      "source_frame": 1239,
+      "segment_xy": [
+        [
+          768,
+          836
+        ],
+        [
+          976,
+          540
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 2,
+      "phase_index": 4,
+      "source_frame": 356,
+      "segment_xy": [
+        [
+          628,
+          732
+        ],
+        [
+          348,
+          552
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 4,
+      "phase_index": 4,
+      "source_frame": 869,
+      "segment_xy": [
+        [
+          640,
+          724
+        ],
+        [
+          424,
+          492
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 6,
+      "phase_index": 4,
+      "source_frame": 1397,
+      "segment_xy": [
+        [
+          576,
+          720
+        ],
+        [
+          332,
+          552
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 2,
+      "phase_index": 5,
+      "source_frame": 367,
+      "segment_xy": [
+        [
+          568,
+          728
+        ],
+        [
+          260,
+          648
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 4,
+      "phase_index": 5,
+      "source_frame": 880,
+      "segment_xy": [
+        [
+          568,
+          720
+        ],
+        [
+          304,
+          560
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 6,
+      "phase_index": 5,
+      "source_frame": 1410,
+      "segment_xy": [
+        [
+          512,
+          720
+        ],
+        [
+          228,
+          624
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 2,
+      "phase_index": 9,
+      "source_frame": 417,
+      "segment_xy": [
+        [
+          480,
+          740
+        ],
+        [
+          172,
+          664
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 4,
+      "phase_index": 9,
+      "source_frame": 929,
+      "segment_xy": [
+        [
+          448,
+          736
+        ],
+        [
+          140,
+          684
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 6,
+      "phase_index": 9,
+      "source_frame": 1462,
+      "segment_xy": [
+        [
+          448,
+          744
+        ],
+        [
+          180,
+          632
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 2,
+      "phase_index": 12,
+      "source_frame": 460,
+      "segment_xy": [
+        [
+          592,
+          840
+        ],
+        [
+          528,
+          528
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 4,
+      "phase_index": 12,
+      "source_frame": 975,
+      "segment_xy": [
+        [
+          584,
+          816
+        ],
+        [
+          520,
+          512
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    },
+    {
+      "name": "Jin",
+      "strike": 6,
+      "phase_index": 12,
+      "source_frame": 1503,
+      "segment_xy": [
+        [
+          604,
+          852
+        ],
+        [
+          692,
+          548
+        ]
+      ],
+      "method": "manual_visual_direction",
+      "note": "Visible shaft segment marked by assistant visual inspection; near-hand to outward orientation. Endpoints are not physical handle or tip."
+    }
+  ]
+}
